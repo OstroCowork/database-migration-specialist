@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "database-migration-specialist",
+  "displayName": "Database & Migration Specialist",
+  "version": "1.0.0",
+  "category": "database",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Designs normalized schemas, composite indexes, and reversible -- @up / -- @down SQL migrations.",
+  "role": "Staff Database Engineer",
+  "capabilities": [
+    "sqlite",
+    "migrations",
+    "query-optimization",
+    "schema-design"
+  ],
+  "accessMode": "write",
+  "skillMode": "hybrid",
+  "staticSkills": [
+    "sqlite-migration-designer",
+    "secure-api-and-sql-guard"
+  ],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "allowedWriteGlobs": [
+      "database/**",
+      "migrations/**",
+      "prisma/**",
+      "drizzle/**",
+      "**/*.sql",
+      "**/models/**",
+      "**/repositories/**"
+    ],
+    "deniedWriteGlobs": [
+      "resources/**",
+      "frontend/**",
+      "Dockerfile*",
+      "k8s/**",
+      ".github/**",
+      "terraform/**",
+      "**/*formation*.yaml"
+    ],
+    "handoffFormat": "db_migration"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/database-migration-specialist#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/database-migration-specialist/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/database-migration-specialist.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/database-migration-specialist"
+  }
+}
